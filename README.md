@@ -4,9 +4,9 @@ Senior Product Designer based in Bulgaria. 15 years in web and product design, t
 
 ## Featured
 
-**[Designing an AI chat people can trust](https://ai-ux-patterns-jade.vercel.app)**
+**[Designing an AI chat people can trust](https://aichat.yoannastefanova.com)**
 A quick guide with nine rules for putting an AI chat inside a product. Each rule has a live example from Nouri, the AI coach I designed for my nutrition app Bite & Burn. The phone works, so you can tap through it.
-[Open the guide](https://ai-ux-patterns-jade.vercel.app) · [Code](https://github.com/stefanovayoanna-hub/ai-ux-patterns)
+[Open the guide](https://aichat.yoannastefanova.com) · [Code](https://github.com/stefanovayoanna-hub/ai-ux-patterns)
 
 ## How I work here
 
@@ -15,3 +15,4 @@ I design and build with Claude Code. Every change is a pull request with a Verce
 ## Find me
 
 [yoannastefanova.com](https://yoannastefanova.com) · [LinkedIn](https://www.linkedin.com/in/yoannastefanova) · [Behance](https://www.behance.net/YoannaStefanova) · stefanova.yoanna@gmail.com
+
